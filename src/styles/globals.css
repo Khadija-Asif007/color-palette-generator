@@ -1,0 +1,7 @@
+@import "tailwindcss/preflight";
+@tailwind utilities;
+
+/* Optional custom styles */
+body {
+  font-family: 'Inter', sans-serif;
+}
